@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midterm Project University Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts  -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap">
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css"
+        integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <!-- banner and nav bar-->
+
+    <section class=" sub-header">
+        <nav>
+            <a href="index.html"> <img src="logo.png" alt="logo pic"></a>
+
+            <div class="nav-link" id="navLink" style="right: 0px;">
+
+
+                <!-- Font Awesome 4 icon close -->
+                <!-- -----js id define--- -->
+
+
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME </a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <!-- before closing we add Font Awesome 4 icone menu  -->
+
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+
+
+
+        </nav>
+
+        <h1>About Us</h1>
+
+    </section>
+    <!-- ----------- About Us content--------- -->
+
+    <section class="about-us">
+        <div class="row">
+            <div class="about-column">
+                <h1>We are the world's largest <br>teaching platform</h1>
+                <p>Eduford University is one of the world’s leading academic and research institutions, offering a
+                    unique educational experience that prepares the next generation of global citizens to lead and make
+                    a difference in the world. We are a vibrant community of exceptional students, faculty, alumni and
+                    professionals dedicated to real-world applications of our research, scholarship, faith and service.
+                    Established in 1989, Eduford is the nation’s oldest Catholic and Jesuit university. Drawing upon the
+                    450-year-old legacy of Jesuit education, we provide students with a world-class learning experience
+                    focused on educating the whole person through exposure to different faiths, cultures and beliefs.
+                </p>
+                <a href="" class="hero-button explore-now">EXPLORE NOW</a>
+
+            </div>
+
+            <div class="about-column">
+                <img src="about.jpg">
+            </div>
+
+        </div>
+
+
+
+    </section>
+
+
+    <!-- Footer -->
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>We’re a leading research university with a heart. Founded in the decade that the U.S. Constitution was
+            signed, we’re the nation’s oldest Catholic and <br>Jesuit university. We’re a community of people who bridge
+            our disparate experiences and identities. Meet the people and places that make Eduford home.</p>
+
+    </section>
+
+    <script src="https://kit.fontawesome.com/ae4b03396b.js" crossorigin="anonymous"></script>
+
+    <!-- ------------------Java script for toggle menu---------- -->
+
+
+    <script>
+        const nav = document.getElementById('navLink');
+        function showMenu() {
+            nav.style.right = '0px';
+        }
+        function hideMenu() {
+            nav.style.right = '-60rem';
+        }
+    </script>
+</body>
+
+</html>

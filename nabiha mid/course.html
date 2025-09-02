@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midterm Project University Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts  -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap">
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css"
+        integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <!-- banner and nav bar-->
+
+    <section class=" sub-header">
+        <nav>
+            <a href="index.html"> <img src="logo.png" alt="logo pic"></a>
+
+            <div class="nav-link" id="navLink" style="right: 0px;">
+
+
+                <!-- Font Awesome 4 icon close -->
+                <!-- -----js id define--- -->
+
+
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME </a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <!-- before closing we add Font Awesome 4 icone menu  -->
+
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+
+
+
+        </nav>
+
+        <h1>Our Courses</h1>
+
+    </section>
+    <!-- Courses we offer -->
+
+    <section class="course">
+        <h1>Courses we offer</h1>
+        <p>Explore the intersection of technology and society. Learn about environmental justice. Take the famous
+            Problem of God course. Our innovative <br>courses inspire and invite you to help solve some of today’s most
+            pressing local, national and global issues.</p>
+
+        <div class="row">
+            <div class="course-column">
+                <h3>Undergraduate Programs</h3>
+                <p>For decades, Eduford College has improved the health of our communities, one graduate at a time. The
+                    JoAnn McGrath School of Nursing and Health Professions, as one of the largest nursing schools in
+                    Wisconsin, offers a wide array of fully accredited nursing programs, guaranteed clinical placements
+                    and a technology-rich Center for Clinical Education.</p>
+            </div>
+
+            <div class="course-column">
+                <h3>Graduate Programs</h3>
+                <p>Building on our strong roots in leadership, health care and education, Eduford is proud to offer an
+                    array of coed graduate programs for women and men who are ready to advance their careers and grow as
+                    leaders. The Eduford College Community Psychology Master's program will help you to meet your goals
+                    of becoming a Licensed Professional Counselor
+            </div>
+
+            <div class="course-column">
+                <h3>Post Graduation</h3>
+                <p>The Eduford, as one of the largest nursing schools in Wisconsin, offers a wide array of fully
+                    accredited nursing programs, guaranteed clinical placements and a technology-rich Center for
+                    Clinical Education. The Eduford College Community Psychology Master's program will help you to meet
+                    your goals of becoming a Licensed Professional Counselor.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Global Campus -->
+
+    <section class="campus">
+        <h1>Our Global Campus</h1>
+        <p>The University of Hartford's main campus is located on Bloomfield Avenue. Surrounded by green space, the main
+            campus is divided into residential and academic buildings connected by a bridge that overlooks the north
+            branch of the Park River, known to us as Hog River.</p>
+        <!-- this row is use for media query  -->
+        <div class="row">
+            <div class="campus-column">
+
+                <img src="london.png" alt="London Pic">
+                <div class="layer">
+                    <h3>LONDON</h3>
+                </div>
+            </div>
+            <div class="campus-column">
+
+                <img src="newyork.png" alt="Newyork Pic">
+                <div class="layer">
+                    <h3>NEWYORK</h3>
+                </div>
+            </div>
+
+            <div class="campus-column">
+
+                <img src="washington.png" alt="W Pic">
+                <div class="layer">
+                    <h3>WASHINGTON</h3>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Our Facilities -->
+    <section class="facilities">
+        <h1>Our Facilities</h1>
+        <p>Explore the intersection of technology and society. Learn about environmental justice. Take the famous
+            Problem of God course.<br> Our innovative courses inspire and invite you to help solve some of today’s most
+            pressing local, national and global issues.</p>
+
+        <div class="row">
+            <div class="facilities-column">
+                <img src="library.png" alt="Library pic">
+                <h3>Undergraduate Programs</h3>
+                <p>For decades, Eduford College has improved the health of our communities, one graduate at a time. The
+                    JoAnn McGrath School of Nursing and Health Professions, as one of the largest nursing schools in
+                    Wisconsin, offers a wide array of fully accredited nursing programs, guaranteed clinical placements
+                    and a technology-rich Center for Clinical Education.</p>
+            </div>
+            <div class="facilities-column">
+                <img src="basketball.png" alt="basketball pic">
+                <h3>Graduate Programs</h3>
+                <p>Building on our strong roots in leadership, health care and education, Eduford is proud to offer an
+                    array of coed graduate programs for women and men who are ready to advance their careers and grow as
+                    leaders. The Eduford College Community Psychology Master's program will help you to meet your goals
+                    of becoming a Licensed Professional Counselor
+            </div>
+
+            <div class="facilities-column">
+                <img src="cafeteria.png" alt="cafeteria pic">
+                <h3>Post Graduation</h3>
+                <p>The Eduford, as one of the largest nursing schools in Wisconsin, offers a wide array of fully
+                    accredited nursing programs, guaranteed clinical placements and a technology-rich Center for
+                    Clinical Education. The Eduford College Community Psychology Master's program will help you to meet
+                    your goals of becoming a Licensed Professional Counselor.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>We’re a leading research university with a heart. Founded in the decade that the U.S. Constitution was
+            signed, we’re the nation’s oldest Catholic and <br>Jesuit university. We’re a community of people who bridge
+            our disparate experiences and identities. Meet the people and places that make Eduford home.</p>
+
+    </section>
+
+    <script src="https://kit.fontawesome.com/ae4b03396b.js" crossorigin="anonymous"></script>
+
+    <!-- ------------------Java script for toggle menu---------- -->
+
+
+    <script>
+        const nav = document.getElementById('navLink');
+        function showMenu() {
+            nav.style.right = '0px';
+        }
+        function hideMenu() {
+            nav.style.right = '-60rem';
+        }
+    </script>
+</body>
+
+</html>
